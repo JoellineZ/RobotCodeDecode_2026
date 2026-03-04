@@ -26,7 +26,9 @@ public class RobotContainer {
   // The robot's subsystems and commands are defined here.
   public Chassis m_chassis = new Chassis();
   public shooter m_shooter = new shooter();
-  
+  public intake m_intake = new intake();
+  public elevator m_elevator = new elevator();
+  public climber m_climber = new climber();
   // Replace with CommandPS4Controller or CommandJoystick if needed
 
   public XboxController drive_controller = new XboxController(Constants.ID_DRIVER_CHASSIS);

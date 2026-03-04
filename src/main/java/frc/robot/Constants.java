@@ -22,6 +22,13 @@ public final class Constants {
   // Shooter Constants
   public static final int ID_SHOOTER_BACK = 5;
   public static final int ID_SHOOTER_FRONT = 6;
+  //Intake Id
+  public static final int ID_INTAKE_ELEVETOR = 7;
+  public static final int ID_INTAKE_WHEEL = 8; 
+  public static final int ID_ = 0;
+  
+  public static final double MAX_ELEV_SPEED_PERCENT = 0.9;
+  public static final double MAX_ELEV_VOLTS = 12*MAX_ELEV_SPEED_PERCENT;
   //Climber ID
   // IO - CONTROLLER
     public static final int ID_DRIVER_CHASSIS = 0;
